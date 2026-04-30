@@ -5,7 +5,3 @@ Welcome to the Cinux wiki!
 
 As of 4/29/26 Ram was finally upgraded on this horrid spec of a laptop lol
 
-**Currently Working On**
-* nvim config
-* (Not Cinux necessarily but my Cloud server is being worked on as well lol)
-I will say ill probably jump around a bit
